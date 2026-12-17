@@ -1,0 +1,12 @@
+{
+  "name": "docker-hub-js-starter",
+  "version": "1.0.0",
+  "description": "Starter Node.js app with sample images ready for Docker build and Docker Hub push",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
